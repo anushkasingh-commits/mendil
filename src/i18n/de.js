@@ -93,7 +93,7 @@ export default {
   radioStatus: '📻 Das Radio ist an: {station}. Es spielt immer wenn die Warteschlange leer ist.',
   radioIsOff: 'Das Radio ist aus.',
   radioStations: 'Radiosender: {stations}. {prefix}radio <Name oder Link> wechselt zwischen den Sendern; {prefix}radio off schaltet es aus.',
-  radioNoStations: 'No stations are set up (RADIO_STATIONS). {prefix}radio <link> plays a station by its stream address.',
+  radioNoStations: 'Es sind keine Radiosender eingerichtet (RADIO_STATIONS). {prefix}radio <Link> spielt einen Sender über seine Stream-Adresse ab.',
   radioUnknown: 'Ich kenne keinen Radiosender namens "{name}". Radiosender: {stations}',
   radioSet: '📻 Radio an: {station}. Es spielt immer dann, wenn die Warteschlange leer ist.',
   radioSetLater: '📻 Im Radio läuft {station}. Es startet immer dann, wenn die Warteschlange leer ist.',
