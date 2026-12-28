@@ -14,7 +14,7 @@ All settings are environment variables, usually set in `.env`.
 | `TS3_CHANNEL` | | Channel to join, by name or path (`Games/Music`). Empty means the default channel. |
 | `TS3_CHANNEL_PASSWORD` | | Channel password |
 | `BOT_NICKNAME` | `Mendil` | Nickname |
-| `BOT_LANGUAGE` | `en` | Chat language: `en`, `de`, `tr` |
+| `BOT_LANGUAGE` | `en` | Chat language: `en`, `de`, `es`, `tr` |
 | `COMMAND_PREFIX` | `!` | Command prefix |
 | `ADMIN_UIDS` | | Comma-separated TeamSpeak unique IDs of [admins](../../guides/roles/). `!whoami` shows yours. |
 | `ADMIN_GROUPS` | | Comma-separated server group IDs of admins. If both admin lists are empty, everyone who may use the bot is an admin. |
@@ -36,6 +36,7 @@ All settings are environment variables, usually set in `.env`.
 | `YTDLP_AUTO_UPDATE` | `true` | Keep yt-dlp up to date in the background (daily, and when YouTube extraction breaks). A new version that fails a self-test is rolled back. |
 | `YTDLP_COOKIES_FILE` | | Cookies file for YouTube, see [YouTube blocks](../../guides/youtube/) |
 | `YTDLP_PROXY` | | Proxy for YouTube traffic only, e.g. `socks5://user:pass@host:1080` |
+| `HTTPS_PROXY` | | HTTP proxy for Mendil's web requests (Spotify) and yt-dlp, e.g. `http://user:pass@host:3128`; `HTTP_PROXY` works too. Mendil turns on Node's proxy support itself, so `NODE_USE_ENV_PROXY` is only needed on Node.js versions too old for that (Mendil says so in the log). See the [FAQ](../../help/faq/). |
 | `ALLOW_PRIVATE_URLS` | `false` | Let `!play` open addresses on private networks (LAN, localhost), e.g. a media server at home. Off by default, see [SECURITY.md](https://github.com/ulaski/mendil/blob/main/SECURITY.md). |
 | `VOICE_BACKEND` | per image | `classic` (official TeamSpeak client) or `native`, see [How it works](../../project/how-it-works/). Each image sets its own; only set this to run the native engine inside the classic image. |
 | `NATIVE_BITRATE` | `128` | Native engine only: Opus bitrate in kbit/s, 48 to 192 |

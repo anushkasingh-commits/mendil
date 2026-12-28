@@ -143,7 +143,7 @@ export default {
   // extra command names / loop mode names for this language (English ones always work)
   commandAliases: {
     play: ['播放'],
-    playnext: ['下一首'],
+    playnext: ['插播'],
     search: ['搜索'],
     pick: ['选择'],
     skip: ['跳过'],
